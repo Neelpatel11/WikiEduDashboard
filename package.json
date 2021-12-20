@@ -78,7 +78,7 @@
     "react-paginate": "^6.3.2",
     "react-redux": "^7.2.3",
     "react-router": "5.1.2",
-    "react-router-dom": "5.1.2",
+    "react-router-dom": "6.2.1",
     "react-router-hash-link": "^1.2.2",
     "react-scroll": "^1.8.1",
     "react-select": "^3.1.1",
@@ -118,10 +118,10 @@
   "scripts": {
     "test": "jest",
     "lint-non-build": "eslint 'test/**/*.{jsx,js}' '*.js'",
-    "start": "node prepare.js && parallel-webpack --config=webpack.multi.js -m=0 --watch -- --env.development --env.watch_js",
+    "start": "node init && node prepare.js && parallel-webpack --config=webpack.multi.js -m=0 --watch -- --env.development --env.watch_js",
     "coverage": "node prepare.js && parallel-webpack --config=webpack.multi.js -m=0 -- --env.development --env.coverage",
     "hot": "node prepare.js && webpack-dev-server --env.development",
-    "build": "node prepare.js && parallel-webpack --config=webpack.multi.js -m=0 -- --env.production",
+    "build": "node init && node prepare.js && parallel-webpack --config=webpack.multi.js -m=0 -- --env.production",
     "analyze": "webpack --env.production --env.stats --profile --json > stats.json && webpack-bundle-analyzer stats.json public/assets/javascripts"
   },
   "engines": {
