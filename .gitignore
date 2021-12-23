@@ -9,7 +9,6 @@
 /vendor/*
 .nyc_output
 .idea/
-.vscode/
 /dump.rdb
 /public/skins
 /tmp_build
@@ -54,3 +53,4 @@ Session.vim
 .byebug_history
 .ruby-gemset
 stats.json
+config.bat
